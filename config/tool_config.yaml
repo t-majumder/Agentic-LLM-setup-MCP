@@ -1,0 +1,14 @@
+tools:
+  # PERCEPTION TOOL
+  perception_tool:
+    description: "Analyzes images and provides detailed descriptions of objects, scenes, and activities"
+    api_url: "http://<YOUR API KEY>:8000/perception_tool"
+    method: "POST"
+    timeout: 30
+    parameters:
+      image_url:
+        type: "string"
+        required: true
+        description: "URL or path to the image to analyze"
+
+# Rest in same format for other tools
